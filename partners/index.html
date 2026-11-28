@@ -353,6 +353,41 @@
       box-shadow: 0 12px 32px rgba(5, 27, 73, 0.055);
     }
 
+    .partner-card {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: 0 12px 32px rgba(5, 27, 73, 0.055);
+      margin-top: 16px;
+    }
+
+    .partner-card img {
+      width: 72px;
+      height: 72px;
+      flex: 0 0 auto;
+      display: block;
+    }
+
+    .partner-card h3 {
+      margin: 0 0 6px;
+      color: var(--navy);
+    }
+
+    .partner-card p {
+      margin: 0;
+    }
+
+    @media (max-width: 560px) {
+      .partner-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
     .feature .icon {
       width: 46px;
       height: 46px;
@@ -865,6 +900,18 @@
       <section class="fine-print">
         <h2>The plain fine print</h2>
         <p>Listing details come from public sources and submissions, and we re-check them. If we ever get something wrong, tell us through the app — or email <a href="mailto:hello@cardfinderlive.com">hello@cardfinderlive.com</a> — and we'll fix it. A listing isn't an endorsement, and CardFinder Live doesn't sell cards or take payments — it just gets collectors to your door.</p>
+      </section>
+      <section class="text-block">
+        <h2>Our partners</h2>
+        <div class="partner-card">
+          <a href="https://hobbycardindex.com/?ref=CARDFINDERLIVE" target="_blank" rel="sponsored noopener">
+            <img src="/assets/partners/hobby-card-index.png" alt="Hobby Card Index logo" loading="lazy">
+          </a>
+          <div>
+            <h3><a href="https://hobbycardindex.com/?ref=CARDFINDERLIVE" target="_blank" rel="sponsored noopener">Hobby Card Index</a></h3>
+            <p>The recent sales and population numbers on CardFinder Live's card pages come from Hobby Card Index — real sold prices for more than 16 million cards, refreshed nightly. Open an account through our link and you'll get 15% off your first year.</p>
+          </div>
+        </div>
       </section>
       <section class="product-next">
         <h2>Explore CardFinder Live</h2>
