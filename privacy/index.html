@@ -133,8 +133,8 @@
     <main>
       <div class="panel">
         <h1>CardFinder Live Privacy Policy</h1>
-        <p><strong>Effective <time datetime="2026-12-16">December 16, 2026</time></strong></p>
-        <p><strong>What changed?</strong> We now explain how to choose optional usage analytics, what happens when you turn it off and how to request a correction. Analytics stays off unless you choose to allow it.</p>
+        <p><strong>Effective <time datetime="2026-12-31">December 31, 2026</time></strong></p>
+        <p><strong>What changed?</strong> We’ve added details about how Go Live detects when you leave a show, what other attendees can see and how the Android practice demo works.</p>
 
         <p>
           CardFinder Live helps sports card collectors, dealers, and show attendees discover cards,
@@ -147,7 +147,7 @@
         <ul>
           <li>Account information, such as name, email address, username, user ID and profile details. If you add a verification phone, Google processes that number for verification and abuse prevention.</li>
           <li>Card listing information, including card details, photos, visibility settings, and related user-generated content.</li>
-          <li>With your permission, we use approximate or precise location to find nearby cards, shops and shows. We check your distance from a show when you try to go Live. Going Live can reveal your association with that venue to other people. You can manage location permission in your device settings. We also use your home state preference to personalize discovery.</li>
+          <li>With your permission, we use approximate or precise location for nearby results. If you choose Go Live, we also use precise location to verify attendance and detect when you leave. See “Location and nearby results” and “Go Live at a show” below.</li>
           <li>In-app messages and related message metadata.</li>
           <li>App activity needed to provide features, including searches, listings and saved items. Section 5a explains the separate use of app activity for usage analytics.</li>
           <li>Device, notification and diagnostic information used to operate the app. If a crash report is shared with us, we use it to diagnose and fix problems.</li>
@@ -160,7 +160,7 @@
           <li>Provide and maintain the app.</li>
           <li>Create and manage user accounts.</li>
           <li>Show cards, card shows, card shops, messages, and related app features.</li>
-          <li>Provide location-based discovery features when enabled by the user.</li>
+          <li>Find nearby cards, shops and shows, verify that you’re at a show and end your live session when you leave, even if your phone is locked.</li>
           <li>Process app access, purchases, subscriptions, passes, and restore-purchase state.</li>
           <li>Send app notifications when enabled.</li>
           <li>Send email to verify accounts and access requests, help you recover your account and confirm approvals.</li>
@@ -169,6 +169,22 @@
           <li>Improve app reliability, diagnose crashes, and protect the service from abuse.</li>
           <li>Understand how people use the app, improve existing features and decide what to build next through the usage analytics described in Section 5a.</li>
         </ul>
+
+        <h2>Location and nearby results</h2>
+        <p>With your permission, CardFinder Live uses your approximate or precise location to find nearby cards, shops and shows. We also use your home state preference to personalize results.</p>
+        <p>Nearby searches may send your coordinates to our services on Google Firebase. To load nearby shows faster, the app can reuse coordinates saved on your phone for up to 48 hours. It removes older coordinates the next time it checks that saved location.</p>
+
+        <h2>Go Live at a show</h2>
+        <p>When you choose Go Live, CardFinder Live uses precise location to verify you’re at the show. During your session, the app uses location in the background to detect when you leave, even if you switch apps or lock your phone. On Android, Google Play services monitors the show boundary.</p>
+        <p>Other attendees can see that you’re at the show and find your available cards. They can’t see your exact location through Go Live. We store your account, show and session IDs and the start and expiration times in Firebase. This record contains no GPS coordinates.</p>
+        <p>Your session and background monitoring end when you stop Go Live, your phone detects you’ve left the show area or the session expires. When you stop or leave, the app requests deletion of the live session record. If you’re offline, your cards may stay in live search until our servers receive the update or the session expires.</p>
+
+        <h2>Try Go Live on Android</h2>
+        <p>The demo uses precise location to create a practice area with a 300-meter radius. Your phone temporarily stores a rounded copy of your starting location and uses Google Play services to detect departures in the background. Only you see the sample cards. The demo doesn’t list you at a show.</p>
+        <p>The demo ends when you tap Stop demo, go back to Profile, leave the practice area or reach 10 minutes. The app clears the saved starting point when it processes the end of the demo. If interrupted, it can finish cleanup when you reopen the app.</p>
+
+        <h2>Your location choices</h2>
+        <p>You can stop Go Live at any time and change location permissions in your device settings. You can browse shows without background location. On Android, Go Live and its demo require precise location and “Allow all the time” to detect departures while your phone is locked.</p>
 
         <h2 id="usage-analytics">5a. Usage analytics</h2>
         <p>Usage analytics is optional. Only eligible adults can turn it on. Both choices give you the same features. You can change your choice in Profile under Usage analytics.</p>
